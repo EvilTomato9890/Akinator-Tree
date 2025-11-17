@@ -1,0 +1,23 @@
+digraph G{
+  rankdir=LR;
+  splines=ortho;
+  nodesep=0.9;
+  ranksep=0.75;
+  node [fontname="Fira Mono",shape=record,style="filled,rounded",fontsize=11];
+  node_0[shape=record,label="ptr: 0x5dd932ba05c0 | val: 0 | { left: 0x5dd932ba05e0 | right: 0x5dd932ba0600 }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 192, 0)];
+  node_1[shape=record,label="ptr: 0x5dd932ba05e0 | val: 0 | { left: 0x5dd932ba0620 | right: 0x5dd932ba0640 }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 224, 0)];
+  node_2[shape=record,label="ptr: 0x5dd932ba0620 | val: 0 | { left: (nil) | right: (nil) }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 32, 0)];
+  node_3[shape=record,label="ptr: 0x5dd932ba0640 | val: 0 | { left: (nil) | right: (nil) }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 64, 0)];
+  node_4[shape=record,label="ptr: 0x5dd932ba0600 | val: 0 | { left: 0x5dd932ba0660 | right: 0x5dd932ba0680 }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 0, 0)];
+  node_5[shape=record,label="ptr: 0x5dd932ba0660 | val: 0 | { left: (nil) | right: (nil) }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 96, 0)];
+  node_6[shape=record,label="ptr: 0x5dd932ba0680 | val: 0 | { left: (nil) | right: (nil) }",color="#6b8fd6",style="filled,bold,rounded",fillcolor=rgba(0, 128, 0)];
+  node_0 -> node_1 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  node_1 -> node_2 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  node_1 -> node_3 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  node_0 -> node_4 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  node_4 -> node_5 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  node_4 -> node_6 [color="#6b8fd6", penwidth=2.2, constraint=true];
+  { rank=same; /* depth=0 */ node_0; }
+  { rank=same; /* depth=1 */ node_1; node_4; }
+  { rank=same; /* depth=2 */ node_2; node_3; node_5; node_6; }
+}

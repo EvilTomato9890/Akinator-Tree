@@ -1,0 +1,1 @@
+("common" ("domestic" ("small" ("Cat" nil nil) ("Hamster" nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))

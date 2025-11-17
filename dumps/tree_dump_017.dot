@@ -1,0 +1,7 @@
+digraph T{
+  node [fontname="Fira Mono",shape=record,style="filled,rounded",fontsize=12];
+  graph [splines=true, nodesep=0.6, ranksep=0.6];
+  node_0x624c14cd3210[shape=record,label="{ {ptr: 0x624c14cd3210} | {val: (null)} | { prev: (nil) | next: 0x624c14cd37b0 } }",color="",fillcolor=""];
+  node_0x624c14cd37b0[shape=record,label="{ {ptr: 0x624c14cd37b0} | {val: root} | { prev: (nil) | next: (nil) } }",color="#5aa99b",fillcolor="#e9fbf5"];
+  node_0x624c14cd3210 -> node_0x624c14cd37b0 [color="#999999"];
+}

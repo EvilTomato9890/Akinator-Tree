@@ -1,0 +1,695 @@
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #0 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After build</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a250
+root ptr : 0x624c14cd0a10
+size     : 15
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: main
+line: 599
+
+-- Called at (passed ver_info) --
+file: source/main.cpp
+func: run_all_tests
+line: 514
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd0a10  0x624c14cd05c0  0x624c14cd0a70  0x624c14cd0ad0  common
+1     0x624c14cd0a70  0x624c14cd0a10  0x624c14cd0b30  0x624c14cd0b90  domestic
+2     0x624c14cd0b30  0x624c14cd0a70  0x624c14cd0cb0  0x624c14cd0d10  small
+3     0x624c14cd0cb0  0x624c14cd0b30  (nil)           (nil)           Cat
+4     0x624c14cd0d10  0x624c14cd0b30  (nil)           (nil)           Hamster
+5     0x624c14cd0b90  0x624c14cd0a70  0x624c14cd0d70  0x624c14cd0dd0  large
+6     0x624c14cd0d70  0x624c14cd0b90  (nil)           (nil)           Dog
+7     0x624c14cd0dd0  0x624c14cd0b90  (nil)           (nil)           Horse
+8     0x624c14cd0ad0  0x624c14cd0a10  0x624c14cd0bf0  0x624c14cd0c50  wild
+9     0x624c14cd0bf0  0x624c14cd0ad0  0x624c14cd0e30  0x624c14cd0e90  small
+10    0x624c14cd0e30  0x624c14cd0bf0  (nil)           (nil)           Fox
+11    0x624c14cd0e90  0x624c14cd0bf0  (nil)           (nil)           Rabbit
+12    0x624c14cd0c50  0x624c14cd0ad0  0x624c14cd0ef0  0x624c14cd0f50  large
+13    0x624c14cd0ef0  0x624c14cd0c50  (nil)           (nil)           Wolf
+14    0x624c14cd0f50  0x624c14cd0c50  (nil)           (nil)           Bear
+
+SVG: dumps/tree_dump_000.svg
+</pre>
+<img src="dumps/tree_dump_000.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #1 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: common 
+Buffer remainder: " ("domestic" ("small" ("Cat" nil nil) ("Hamster" nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil)</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  (nil)           (nil)           common
+
+SVG: dumps/tree_dump_001.svg
+</pre>
+<img src="dumps/tree_dump_001.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #2 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: domestic 
+Buffer remainder: " ("small" ("Cat" nil nil) ("Hamster" nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  (nil)           (nil)           domestic
+
+SVG: dumps/tree_dump_002.svg
+</pre>
+<img src="dumps/tree_dump_002.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #3 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: small 
+Buffer remainder: " ("Cat" nil nil) ("Hamster" nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  (nil)           domestic
+2     0x624c14cd2a10  0x624c14cd1440  (nil)           (nil)           small
+
+SVG: dumps/tree_dump_003.svg
+</pre>
+<img src="dumps/tree_dump_003.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #4 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Cat 
+Buffer remainder: " nil nil) ("Hamster" nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  (nil)           domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  (nil)           small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+
+SVG: dumps/tree_dump_004.svg
+</pre>
+<img src="dumps/tree_dump_004.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #5 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Hamster 
+Buffer remainder: " nil nil)) ("large" ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  (nil)           domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+
+SVG: dumps/tree_dump_005.svg
+</pre>
+<img src="dumps/tree_dump_005.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #6 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: large 
+Buffer remainder: " ("Dog" nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  (nil)           (nil)           large
+
+SVG: dumps/tree_dump_006.svg
+</pre>
+<img src="dumps/tree_dump_006.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #7 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Dog 
+Buffer remainder: " nil nil) ("Horse" nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  (nil)           large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+
+SVG: dumps/tree_dump_007.svg
+</pre>
+<img src="dumps/tree_dump_007.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #8 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Horse 
+Buffer remainder: " nil nil))) ("wild" ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  (nil)           common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+
+SVG: dumps/tree_dump_008.svg
+</pre>
+<img src="dumps/tree_dump_008.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #9 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: wild 
+Buffer remainder: " ("small" ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  (nil)           (nil)           wild
+
+SVG: dumps/tree_dump_009.svg
+</pre>
+<img src="dumps/tree_dump_009.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #10 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: small 
+Buffer remainder: " ("Fox" nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  (nil)           wild
+9     0x624c14cd3370  0x624c14cd3210  (nil)           (nil)           small
+
+SVG: dumps/tree_dump_010.svg
+</pre>
+<img src="dumps/tree_dump_010.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #11 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:26</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Fox 
+Buffer remainder: " nil nil) ("Rabbit" nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  (nil)           wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  (nil)           small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+
+SVG: dumps/tree_dump_011.svg
+</pre>
+<img src="dumps/tree_dump_011.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #12 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:27</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Rabbit 
+Buffer remainder: " nil nil)) ("large" ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  (nil)           wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  0x624c14cd3640  small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+11    0x624c14cd3640  0x624c14cd3370  (nil)           (nil)           Rabbit
+
+SVG: dumps/tree_dump_012.svg
+</pre>
+<img src="dumps/tree_dump_012.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #13 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:27</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: large 
+Buffer remainder: " ("Wolf" nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  0x624c14cd37b0  wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  0x624c14cd3640  small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+11    0x624c14cd3640  0x624c14cd3370  (nil)           (nil)           Rabbit
+12    0x624c14cd37b0  0x624c14cd3210  (nil)           (nil)           large
+
+SVG: dumps/tree_dump_013.svg
+</pre>
+<img src="dumps/tree_dump_013.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #14 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:32</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Wolf 
+Buffer remainder: " nil nil) ("Bear" nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  0x624c14cd37b0  wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  0x624c14cd3640  small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+11    0x624c14cd3640  0x624c14cd3370  (nil)           (nil)           Rabbit
+12    0x624c14cd37b0  0x624c14cd3210  0x624c14cd3910  (nil)           large
+13    0x624c14cd3910  0x624c14cd37b0  (nil)           (nil)           Wolf
+
+SVG: dumps/tree_dump_014.svg
+</pre>
+<img src="dumps/tree_dump_014.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #15 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:32</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: Bear 
+Buffer remainder: " nil nil))))</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  0x624c14cd37b0  wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  0x624c14cd3640  small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+11    0x624c14cd3640  0x624c14cd3370  (nil)           (nil)           Rabbit
+12    0x624c14cd37b0  0x624c14cd3210  0x624c14cd3910  0x624c14cd3a80  large
+13    0x624c14cd3910  0x624c14cd37b0  (nil)           (nil)           Wolf
+14    0x624c14cd3a80  0x624c14cd37b0  (nil)           (nil)           Bear
+
+SVG: dumps/tree_dump_015.svg
+</pre>
+<img src="dumps/tree_dump_015.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #16 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:32</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading from file in test</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd13c0
+size     : 15
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 96
+
+-- Called at (passed ver_info) --
+file: source/main.cpp
+func: test_write_read_tree
+line: 121
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd13c0  0x624c14cd12a0  0x624c14cd1440  0x624c14cd3210  common
+1     0x624c14cd1440  0x624c14cd13c0  0x624c14cd2a10  0x624c14cd2df0  domestic
+2     0x624c14cd2a10  0x624c14cd1440  0x624c14cd2b30  0x624c14cd2c90  small
+3     0x624c14cd2b30  0x624c14cd2a10  (nil)           (nil)           Cat
+4     0x624c14cd2c90  0x624c14cd2a10  (nil)           (nil)           Hamster
+5     0x624c14cd2df0  0x624c14cd1440  0x624c14cd2f50  0x624c14cd30b0  large
+6     0x624c14cd2f50  0x624c14cd2df0  (nil)           (nil)           Dog
+7     0x624c14cd30b0  0x624c14cd2df0  (nil)           (nil)           Horse
+8     0x624c14cd3210  0x624c14cd13c0  0x624c14cd3370  0x624c14cd37b0  wild
+9     0x624c14cd3370  0x624c14cd3210  0x624c14cd34d0  0x624c14cd3640  small
+10    0x624c14cd34d0  0x624c14cd3370  (nil)           (nil)           Fox
+11    0x624c14cd3640  0x624c14cd3370  (nil)           (nil)           Rabbit
+12    0x624c14cd37b0  0x624c14cd3210  0x624c14cd3910  0x624c14cd3a80  large
+13    0x624c14cd3910  0x624c14cd37b0  (nil)           (nil)           Wolf
+14    0x624c14cd3a80  0x624c14cd37b0  (nil)           (nil)           Bear
+
+SVG: dumps/tree_dump_016.svg
+</pre>
+<img src="dumps/tree_dump_016.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #17 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:32</span>
+<span style="color:#ff4d4f;font-weight:700;">After reading node: root 
+Buffer remainder: " nil nil)</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a110
+root ptr : 0x624c14cd37b0
+size     : 0
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: test_single_node
+line: 240
+
+-- Called at (passed ver_info) --
+file: source/tree_file_io.cpp
+func: debug_print_buffer_remainder
+line: 99
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd37b0  0x624c14cd3210  (nil)           (nil)           root
+
+SVG: dumps/tree_dump_017.svg
+</pre>
+<img src="dumps/tree_dump_017.svg" style="max-width:2250px;"/>
+
+<hr>
+<pre style="font-family:'Fira Mono', monospace;font-size:16px; line-height:1.28;background:#0b0e14; color:#e6e1cf;padding:12px; border-radius:10px;">
+<span style="color:#6b8fd6;font-weight:700;">====================[ TREE DUMP #18 ]====================</span>
+Timestamp: <span style="color:#8be9fd;">2025-11-17 19:45:33</span>
+<span style="color:#ff4d4f;font-weight:700;">After akinator run</span>
+<span style="color:#6b8fd6;font-weight:700;">===================================================</span>
+tree ptr : 0x7fff16f3a250
+root ptr : 0x624c14cd0a10
+size     : 15
+
+-- Created at (tree ver_info) --
+file: source/main.cpp
+func: main
+line: 599
+
+-- Called at (passed ver_info) --
+file: source/main.cpp
+func: main
+line: 620
+
+IDX   NODE PTR        PARENT PTR      LEFT PTR        RIGHT PTR       VALUE
+----  --------------  --------------  --------------  --------------  --------------------
+0     0x624c14cd0a10  0x624c14cd05c0  0x624c14cd0a70  0x624c14cd0ad0  common
+1     0x624c14cd0a70  0x624c14cd0a10  0x624c14cd0b30  0x624c14cd0b90  domestic
+2     0x624c14cd0b30  0x624c14cd0a70  0x624c14cd0cb0  0x624c14cd0d10  small
+3     0x624c14cd0cb0  0x624c14cd0b30  (nil)           (nil)           Cat
+4     0x624c14cd0d10  0x624c14cd0b30  (nil)           (nil)           Hamster
+5     0x624c14cd0b90  0x624c14cd0a70  0x624c14cd0d70  0x624c14cd0dd0  large
+6     0x624c14cd0d70  0x624c14cd0b90  (nil)           (nil)           Dog
+7     0x624c14cd0dd0  0x624c14cd0b90  (nil)           (nil)           Horse
+8     0x624c14cd0ad0  0x624c14cd0a10  0x624c14cd0bf0  0x624c14cd0c50  wild
+9     0x624c14cd0bf0  0x624c14cd0ad0  0x624c14cd0e30  0x624c14cd0e90  small
+10    0x624c14cd0e30  0x624c14cd0bf0  (nil)           (nil)           Fox
+11    0x624c14cd0e90  0x624c14cd0bf0  (nil)           (nil)           Rabbit
+12    0x624c14cd0c50  0x624c14cd0ad0  0x624c14cd0ef0  0x624c14cd0f50  large
+13    0x624c14cd0ef0  0x624c14cd0c50  (nil)           (nil)           Wolf
+14    0x624c14cd0f50  0x624c14cd0c50  (nil)           (nil)           Bear
+
+SVG: dumps/tree_dump_018.svg
+</pre>
+<img src="dumps/tree_dump_018.svg" style="max-width:2250px;"/>
+
+<hr>

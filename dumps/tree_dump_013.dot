@@ -1,0 +1,31 @@
+digraph T{
+  node [fontname="Fira Mono",shape=record,style="filled,rounded",fontsize=12];
+  graph [splines=true, nodesep=0.6, ranksep=0.6];
+  node_0x624c14cd12a0[shape=record,label="{ {ptr: 0x624c14cd12a0} | {val: (null)} | { prev: (nil) | next: 0x624c14cd13c0 } }",color="",fillcolor=""];
+  node_0x624c14cd13c0[shape=record,label="{ {ptr: 0x624c14cd13c0} | {val: common} | { prev: 0x624c14cd1440 | next: 0x624c14cd3210 } }",color="#5aa99b",fillcolor="#e9fbf5"];
+  node_0x624c14cd1440[shape=record,label="{ {ptr: 0x624c14cd1440} | {val: domestic} | { prev: 0x624c14cd2a10 | next: 0x624c14cd2df0 } }",color="#8e6bd6",fillcolor="#f1eafd"];
+  node_0x624c14cd2a10[shape=record,label="{ {ptr: 0x624c14cd2a10} | {val: small} | { prev: 0x624c14cd2b30 | next: 0x624c14cd2c90 } }",color="#8e6bd6",fillcolor="#f1eafd"];
+  node_0x624c14cd2b30[shape=record,label="{ {ptr: 0x624c14cd2b30} | {val: Cat} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd2c90[shape=record,label="{ {ptr: 0x624c14cd2c90} | {val: Hamster} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd2df0[shape=record,label="{ {ptr: 0x624c14cd2df0} | {val: large} | { prev: 0x624c14cd2f50 | next: 0x624c14cd30b0 } }",color="#8e6bd6",fillcolor="#f1eafd"];
+  node_0x624c14cd2f50[shape=record,label="{ {ptr: 0x624c14cd2f50} | {val: Dog} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd30b0[shape=record,label="{ {ptr: 0x624c14cd30b0} | {val: Horse} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd3210[shape=record,label="{ {ptr: 0x624c14cd3210} | {val: wild} | { prev: 0x624c14cd3370 | next: 0x624c14cd37b0 } }",color="#8e6bd6",fillcolor="#f1eafd"];
+  node_0x624c14cd3370[shape=record,label="{ {ptr: 0x624c14cd3370} | {val: small} | { prev: 0x624c14cd34d0 | next: 0x624c14cd3640 } }",color="#8e6bd6",fillcolor="#f1eafd"];
+  node_0x624c14cd34d0[shape=record,label="{ {ptr: 0x624c14cd34d0} | {val: Fox} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd3640[shape=record,label="{ {ptr: 0x624c14cd3640} | {val: Rabbit} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd37b0[shape=record,label="{ {ptr: 0x624c14cd37b0} | {val: large} | { prev: (nil) | next: (nil) } }",color="#c9fbdbff",fillcolor="#e8f9e5ff"];
+  node_0x624c14cd12a0 -> node_0x624c14cd13c0 [color="#999999"];
+  node_0x624c14cd13c0 -> node_0x624c14cd1440 [color="#999999"];
+  node_0x624c14cd13c0 -> node_0x624c14cd3210 [color="#999999"];
+  node_0x624c14cd1440 -> node_0x624c14cd2a10 [color="#999999"];
+  node_0x624c14cd1440 -> node_0x624c14cd2df0 [color="#999999"];
+  node_0x624c14cd2a10 -> node_0x624c14cd2b30 [color="#999999"];
+  node_0x624c14cd2a10 -> node_0x624c14cd2c90 [color="#999999"];
+  node_0x624c14cd2df0 -> node_0x624c14cd2f50 [color="#999999"];
+  node_0x624c14cd2df0 -> node_0x624c14cd30b0 [color="#999999"];
+  node_0x624c14cd3210 -> node_0x624c14cd3370 [color="#999999"];
+  node_0x624c14cd3210 -> node_0x624c14cd37b0 [color="#999999"];
+  node_0x624c14cd3370 -> node_0x624c14cd34d0 [color="#999999"];
+  node_0x624c14cd3370 -> node_0x624c14cd3640 [color="#999999"];
+}
